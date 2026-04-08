@@ -28,21 +28,6 @@ The system is designed to be **flexible, scalable, and dataset-independent**, ma
 
 ---
 
-## 📁 Project Structure
-AI_SCM_Project/
-│
-├── data/
-│   └── your_dataset.csv
-│
-├── src/
-│   ├── preprocess.py
-│   ├── model.py
-│   ├── inventory.py
-│   ├── report.py
-│
-├── main.py
-└── README.md
-
 ## ▶️ How to Run
 
 ### 1. Install dependencies
